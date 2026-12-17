@@ -41,27 +41,18 @@ More client work is on the [SILAVA site](https://silava.netlify.app/).
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,vite,threejs,nodejs,supabase,postgres,html,css,figma,arduino,git,github,netlify,vercel&perline=9" alt="Tech stack" />
 </p>
 
-## GitHub stats
+## Track record
+
+<table align="center">
+  <tr>
+    <td align="center" width="200"><h1>8</h1><b>Products live</b><br /><sub>web apps, stores and platforms in production</sub></td>
+    <td align="center" width="200"><h1>6</h1><b>Industries</b><br /><sub>healthcare, e-commerce, CleanTech, advertising, engineering, manufacturing</sub></td>
+    <td align="center" width="200"><h1>End&#8209;to&#8209;end</h1><b>Idea to launch</b><br /><sub>design, code, payments, hosting and domains</sub></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sivaganeshadapa&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=0EA5E9&text_color=8B949E&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaganeshadapa&layout=compact&hide_border=true&bg_color=00000000&title_color=7C3AED&text_color=8B949E&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sivaganeshadapa&hide_border=true&background=00000000&ring=7C3AED&fire=0EA5E9&currStreakLabel=7C3AED&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&stroke=8B949E40" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivaganeshadapa/sivaganeshadapa/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivaganeshadapa/sivaganeshadapa/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/sivaganeshadapa/sivaganeshadapa/output/github-snake.svg" alt="Snake eating my contribution graph" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sivaganeshadapa&label=Profile%20views&color=7C3AED&style=flat" alt="Profile views" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaganeshadapa&layout=compact&hide_border=true&bg_color=00000000&title_color=7C3AED&text_color=8B949E&langs_count=6&card_width=420" alt="Top languages" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:7C3AED&height=110&section=footer" width="100%" alt="" />
